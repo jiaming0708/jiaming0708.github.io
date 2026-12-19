@@ -46,6 +46,7 @@ post_asset_folder: true
 marked:
   prependRoot: true
   postAsset: true
+  lazyload: true
 relative_link: false
 future: true
 syntax_highlighter: highlight.js
