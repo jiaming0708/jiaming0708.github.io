@@ -157,4 +157,4 @@ jobs:
               }]
             }" \
             "${DISCORD_WEBHOOK}" \
-            || echo "::warning::Discord notification failed"
+            || printf "\n::warning::Discord notification failed\n"
