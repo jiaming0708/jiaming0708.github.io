@@ -7,7 +7,7 @@ categories:
 - CSS
 tags:
 - CSS
-- debug
+- Debug
 ---
 
 如果要掛載另一個網站的內容進來時，通常會使用iframe，今天要來分享一下在ios safari的bug，並且要如何解決
