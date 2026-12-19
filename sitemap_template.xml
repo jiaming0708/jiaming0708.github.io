@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 {#- Based on hexo-generator-sitemap/sitemap.xml. The home, tag and category
-    pages use their newest post as lastmod instead of the build date. #}
+    pages use their newest post as lastmod instead of the build date. Tags and
+    categories with a single post are noindex (see scripts/listing-seo.js), so
+    they are left out. #}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   {% for post in posts %}
   <url>
@@ -18,21 +20,21 @@
     <priority>1.0</priority>
   </url>
 
-  {% for tag in tags %}
+  {% for tag in tags %}{% if tag.length >= 2 %}
   <url>
     <loc>{{ tag.permalink | uriencode }}</loc>
     <lastmod>{{ tag.posts.sort('-updated').first().updated | formatDate }}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
-  {% endfor %}
+  {% endif %}{% endfor %}
 
-  {% for cat in categories %}
+  {% for cat in categories %}{% if cat.length >= 2 %}
   <url>
     <loc>{{ cat.permalink | uriencode }}</loc>
     <lastmod>{{ cat.posts.sort('-updated').first().updated | formatDate }}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
-  {% endfor %}
+  {% endif %}{% endfor %}
 </urlset>
