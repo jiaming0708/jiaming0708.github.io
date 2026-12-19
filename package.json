@@ -6,6 +6,7 @@
     "build": "hexo generate",
     "clean": "hexo clean",
     "deploy": "hexo deploy",
+    "icons": "node tools/build-icons.js",
     "server": "hexo server"
   },
   "hexo": {
