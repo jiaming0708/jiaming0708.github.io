@@ -23,7 +23,7 @@ tags:
 * 寬度超過100%
 * 捲動穿透看到iframe後層的內容
 
-![issue](issue.gif)
+![issue](issue.webp)
 
 可以從底下的button看到，寬度是不正確的，並且在捲動的時候，有個莫名的背景出現。
 

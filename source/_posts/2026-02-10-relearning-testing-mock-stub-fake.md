@@ -14,7 +14,7 @@ thumbnail:
 
 <!-- more -->
 
-![cover](cover.png)
+![cover](cover.jpg)
 
 雖然書是用 JavaScript，但我最近主要碰的是 Dotnet，因此本文章的所有內容會以 Dotnet 為主
 

@@ -39,7 +39,7 @@ tags:
 
 在 IIS 的 root 找到 `Application Request Routing(ARR)`
 
-![iis home](iis-home.png)
+![iis home](iis-home.jpg)
 
 在 ARR 的右側點選 `Server Proxy Setting`
 

@@ -50,7 +50,7 @@ tags:
 
 可以模擬訊號位置到別的地區，對於這方面的測試是蠻方便的，最簡單的測試是打開 google map 並且變更設定到 `berlin` ，重新整理後就會發現自己離開台灣啦🤩（<s>可以打卡出國了</s>
 
-![geolocation](geolocation.png)
+![geolocation](geolocation.webp)
 
 ### Orientation
 
@@ -58,7 +58,7 @@ tags:
 
 ![orientation](orientation.png)
 
-![orientation-result](orientation-result.png)
+![orientation-result](orientation-result.webp)
 
 ## Network Condition
 

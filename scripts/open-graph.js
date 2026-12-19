@@ -2,10 +2,10 @@
 
 'use strict';
 
-const DEFAULT_IMAGE = '/images/og-default.png';
+const DEFAULT_IMAGE = '/images/og-default.jpg';
 
-// Social networks cannot show SVG or inline images.
-const isShareable = src => Boolean(src) && !/^data:|\.svg(?:[?#]|$)/i.test(src);
+// Social networks cannot show SVG or inline images, and support for WebP varies.
+const isShareable = src => Boolean(src) && !/^data:|\.(?:svg|webp)(?:[?#]|$)/i.test(src);
 
 const contentImages = content =>
   Array.from((content || '').matchAll(/<img [^>]*?src=['"]([^'"]+)/gi), match => match[1]);
