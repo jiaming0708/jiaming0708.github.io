@@ -1,14 +1,3 @@
-{# Custom og:image from thumbnail field #}
-{%- if page.thumbnail %}
-  {%- if page.thumbnail.startsWith('http') %}
-    <meta property="og:image" content="{{ page.thumbnail }}">
-  {%- elif page.thumbnail.startsWith('/') %}
-    <meta property="og:image" content="{{ config.url }}{{ page.thumbnail }}">
-  {%- else %}
-    <meta property="og:image" content="{{ config.url }}/{{ page.path }}{{ page.thumbnail }}">
-  {%- endif %}
-{%- endif %}
-
 {# Agent discovery links (RFC 8288) #}
 <link rel="robots" href="{{ config.url }}/robots.txt" type="text/plain">
 <link rel="sitemap" href="{{ config.url }}/sitemap.xml" type="application/xml">

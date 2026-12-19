@@ -8,7 +8,7 @@ categories:
 tags:
 - Blazor
 - C#
-thumbnail: /images/blazor.jp
+thumbnail: /images/blazor.jpg
 ---
 
 在 Dotnet 8 以前，微軟有提供過 WASM 可以直接給 API server 託管的功能，等於是只要架一個網站就可以前後端分離，但這樣的設定會衍生打不存在的 API 不會回傳 404，反而是回傳前端 index.html。
