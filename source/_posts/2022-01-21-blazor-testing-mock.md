@@ -1,5 +1,6 @@
 ---
 title: '[Blazor] 元件測試 - mock'
+series: Blazor 元件測試
 date: 2022-01-21 15:40:56
 updated: 2022-01-21 15:40:56
 categories:

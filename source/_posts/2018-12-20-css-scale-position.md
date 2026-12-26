@@ -1,5 +1,6 @@
 ---
 title: '[crop系列] 1 scale和position的糾葛'
+series: crop 圖片裁切
 date: 2018-12-20 22:27:56
 updated: 2018-12-20 22:27:56
 categories:

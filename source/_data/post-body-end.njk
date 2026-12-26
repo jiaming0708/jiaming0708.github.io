@@ -1,0 +1,20 @@
+{# Series navigation: lists every post with the same `series` front matter, oldest first -#}
+{%- if page.series %}
+  {%- set seriesPosts = site.posts.find({ series: page.series }).sort('date').toArray() %}
+  {%- if seriesPosts.length > 1 %}
+    {%- set current = 0 %}
+    {%- for item in seriesPosts %}{% if item.path === page.path %}{% set current = loop.index %}{% endif %}{% endfor %}
+<nav class="series-nav" aria-label="系列文章">
+  <p><strong>本文是「{{ page.series }}」系列的第 {{ current }} 篇，共 {{ seriesPosts.length }} 篇</strong></p>
+  <ol>
+    {%- for item in seriesPosts %}
+      {%- if item.path === page.path %}
+    <li><strong>{{ item.title }}（本篇）</strong></li>
+      {%- else %}
+    <li><a href="{{ url_for(item.path) }}">{{ item.title }}</a></li>
+      {%- endif %}
+    {%- endfor %}
+  </ol>
+</nav>
+  {%- endif %}
+{%- endif -%}

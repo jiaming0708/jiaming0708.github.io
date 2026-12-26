@@ -1,5 +1,6 @@
 ---
 title: '[Blazor] 元件測試 - JSRuntime、NavigationManager'
+series: Blazor 元件測試
 date: 2022-02-26 10:18:36
 updated: 2022-02-26 10:18:36
 categories:

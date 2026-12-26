@@ -1,5 +1,6 @@
 ---
 title: '[Blazor] 元件測試 - Service'
+series: Blazor 元件測試
 date: 2022-01-28 09:25:36
 updated: 2022-01-28 09:25:36
 categories:

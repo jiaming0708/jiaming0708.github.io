@@ -1,5 +1,6 @@
 ---
 title: 在本機使用Docker架Gitea和DroneCI
+series: Gitea 架設
 date: 2021-03-22 10:04:38
 updated: 2021-03-22 10:04:38
 categories:

@@ -1,5 +1,6 @@
 ---
 title: Jenkins 與 Gitea 整合
+series: Gitea 架設
 date: 2022-03-15 15:04:59
 updated: 2022-03-15 15:04:59
 categories:
