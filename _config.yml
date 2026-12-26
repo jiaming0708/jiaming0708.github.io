@@ -4,8 +4,8 @@
 
 # Site
 title: Secret Note
-subtitle: 機密檔案
-description: 記錄一些自己記不住的東西
+subtitle: 機密檔案｜工程師的實戰踩坑筆記
+description: 把工作中真正遇到的問題整理成筆記：發生什麼事、怎麼解、要注意什麼。記下那些查過一次、下次又會忘的解法。
 author: Jimmy Ho
 language: zh-TW
 timezone: Asia/Taipei
