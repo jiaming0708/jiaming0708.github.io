@@ -34,6 +34,8 @@
   },
   "resolutions": {
     "glob": "^15.0.9",
-    "js-yaml": "^4.3.2"
+    "htmlparser2": "^12.0.0",
+    "js-yaml": "^4.3.2",
+    "parse5": "^8.1.1"
   }
 }
