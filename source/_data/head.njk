@@ -1,8 +1,18 @@
+{# High-resolution favicons for search engines (Google requires >=48px) and modern browsers #}
+<link rel="icon" type="image/png" sizes="48x48" href="/images/favicon-48x48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/images/favicon-192x192.png">
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="shortcut icon" href="/images/favicon.ico">
+
+{# Structured data (JSON-LD) #}
+{%- if structured_data %}
+{{- structured_data() }}
+{%- endif %}
+
 {# Agent discovery links (RFC 8288) #}
 <link rel="robots" href="{{ config.url }}/robots.txt" type="text/plain">
 <link rel="sitemap" href="{{ config.url }}/sitemap.xml" type="application/xml">
 <link rel="alternate" href="{{ config.url }}/atom.xml" type="application/atom+xml" title="Atom Feed">
-<link rel="search" href="{{ config.url }}/search.xml" type="application/opensearchdescription+xml" title="Site Search">
 <link rel="privacy-policy" href="{{ config.url }}/Privacy-Policy/" title="Privacy Policy">
 <link rel="author" href="{{ config.url }}/about/" title="About">
 <link rel="archives" href="{{ config.url }}/archives/" title="Archives">
