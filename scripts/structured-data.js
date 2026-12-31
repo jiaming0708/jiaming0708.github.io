@@ -6,6 +6,20 @@ const { prettyUrls, stripHTML } = require('hexo-util');
 
 const DEFAULT_IMAGE = '/images/og-default.jpg';
 const LOGO_PATH = '/images/favicon-192x192.png';
+const AUTHOR_KNOWS_ABOUT = [
+  'C#',
+  '.NET Core',
+  'ASP.NET',
+  'Blazor',
+  'Angular',
+  'Flutter',
+  'TypeScript',
+  'Docker',
+  'Nginx',
+  'CI/CD',
+  'Oracle Database',
+  'SQL Server'
+];
 
 const isShareable = src => Boolean(src) && !/^data:|\.(?:svg|webp)(?:[?#]|$)/i.test(src);
 
@@ -29,6 +43,14 @@ const plainDescription = (page, config) => {
   return decodeEntities(stripHTML(raw)).replace(/\s+/g, ' ').trim().slice(0, 200);
 };
 
+const countWords = html => {
+  if (!html) return 0;
+  const text = decodeEntities(stripHTML(html));
+  const cjk = (text.match(/[\u4e00-\u9fff]/g) || []).length;
+  const latin = (text.replace(/[\u4e00-\u9fff]/g, ' ').match(/[a-zA-Z0-9_]+/g) || []).length;
+  return cjk + latin;
+};
+
 const socialUrls = social => {
   if (!social || typeof social !== 'object') return [];
   return Object.values(social)
@@ -40,7 +62,7 @@ const serializeJsonLd = data =>
   `<script type="application/ld+json">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>`;
 
 hexo.extend.helper.register('structured_data', function() {
-  const { config, theme, page } = this;
+  const { config, theme, page, site } = this;
   const siteUrl = config.url.replace(/\/+$/, '');
   const siteRoot = `${siteUrl}/`;
   const canonicalUrl = prettyUrls(this.url || new URL(page.path || '', siteRoot).toString(), config.pretty_urls);
@@ -50,7 +72,9 @@ hexo.extend.helper.register('structured_data', function() {
     '@type': 'Person',
     '@id': `${siteUrl}/#author`,
     name: config.author,
-    url: `${siteUrl}/about/`
+    jobTitle: 'Software Engineer',
+    url: `${siteUrl}/about/`,
+    knowsAbout: AUTHOR_KNOWS_ABOUT
   };
   if (theme.avatar && theme.avatar.url) {
     author.image = new URL(theme.avatar.url, siteRoot).toString();
@@ -72,6 +96,7 @@ hexo.extend.helper.register('structured_data', function() {
     }
   };
 
+  const websiteRef = { '@id': `${siteUrl}/#website` };
   const graph = [];
 
   if (this.is_home() && (!page.current || page.current === 1)) {
@@ -91,10 +116,12 @@ hexo.extend.helper.register('structured_data', function() {
     const tags = page.tags ? page.tags.toArray().map(tag => tag.name).filter(Boolean) : [];
     const description = plainDescription(page, config);
     const image = new URL(pickShareImage(page), canonicalUrl).toString();
+    const wordCount = countWords(page.content);
 
     const article = {
       '@type': 'BlogPosting',
       '@id': `${canonicalUrl}#article`,
+      url: canonicalUrl,
       mainEntityOfPage: {
         '@type': 'WebPage',
         '@id': canonicalUrl
@@ -106,14 +133,21 @@ hexo.extend.helper.register('structured_data', function() {
       dateModified: (page.updated || page.date).toISOString(),
       inLanguage: page.lang || config.language,
       author,
-      publisher
+      publisher,
+      isPartOf: page.series
+        ? [
+            websiteRef,
+            {
+              '@type': 'CreativeWorkSeries',
+              name: page.series,
+              url: `${siteUrl}/serials/`
+            }
+          ]
+        : websiteRef
     };
-    if (categories.length) {
-      article.articleSection = categories[categories.length - 1].name;
-    }
-    if (tags.length) {
-      article.keywords = tags;
-    }
+    if (wordCount > 0) article.wordCount = wordCount;
+    if (categories.length) article.articleSection = categories[categories.length - 1].name;
+    if (tags.length) article.keywords = tags;
 
     const crumbs = [
       { '@type': 'ListItem', position: 1, name: config.title, item: siteRoot }
@@ -136,6 +170,45 @@ hexo.extend.helper.register('structured_data', function() {
     graph.push(article, {
       '@type': 'BreadcrumbList',
       itemListElement: crumbs
+    });
+  } else if (page.path === 'about/index.html') {
+    graph.push(
+      {
+        '@type': 'ProfilePage',
+        '@id': `${canonicalUrl}#profile`,
+        url: canonicalUrl,
+        name: page.title || '關於我',
+        description: plainDescription(page, config),
+        inLanguage: page.lang || config.language,
+        isPartOf: websiteRef,
+        mainEntity: { '@id': author['@id'] }
+      },
+      author
+    );
+  } else if (page.path === 'serials/index.html') {
+    const seriesPosts = site.posts
+      .toArray()
+      .filter(post => Boolean(post.series))
+      .sort((a, b) => a.date - b.date);
+
+    graph.push({
+      '@type': 'CollectionPage',
+      '@id': `${canonicalUrl}#collection`,
+      url: canonicalUrl,
+      name: page.title || '系列文章',
+      description: plainDescription(page, config),
+      inLanguage: page.lang || config.language,
+      isPartOf: websiteRef,
+      author: { '@id': author['@id'] },
+      mainEntity: {
+        '@type': 'ItemList',
+        itemListElement: seriesPosts.map((post, idx) => ({
+          '@type': 'ListItem',
+          position: idx + 1,
+          name: post.title,
+          url: post.permalink
+        }))
+      }
     });
   }
 
