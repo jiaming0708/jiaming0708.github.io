@@ -17,7 +17,7 @@ thumbnail: /images/dotnet-core.png
 
 > 環境: Dotnet 9
 
-## 直接加
+## 作法一：在單次請求直接加上 Header
 
 最直接的作法是在每個 request 前加上 header
 
@@ -34,7 +34,7 @@ app.MapGet("/weatherforecast", (HttpRequest request, [FromServices] HttpClient h
     .WithOpenApi();
 ```
 
-## 使用 DelegatingHandler
+## 作法二：透過 DelegatingHandler 統一注入 Header
 
 上面的作法很簡單，但每個都要自己加，變得很難以管理
 c# 有提供 [DelegatingHandler](https://learn.microsoft.com/en-us/aspnet/web-api/overview/advanced/httpclient-message-handlers) 的做法，這等於是 interceptor 中介，也可以說是 middleware，讓我們可以統一的加上 header 的行為

@@ -95,7 +95,7 @@ public class Function
 }
 ```
 
-## Base64
+## 作法一：接收 Base64 字串上傳 S3
 
 使用 `APIGatewayProxyRequest` 來取得請求的資料，並且使用 Base64 轉成 byte 再使用 S3 的 `TransferUtilityUploadRequest` 物件上傳
 
@@ -146,7 +146,7 @@ public class Function
 }
 ```
 
-## multipart/form-data
+## 作法二：使用 HttpMultipartParser 解析 multipart/form-data 上傳 S3
 
 安裝 [HttpMultipartParser](https://github.com/Http-Multipart-Data-Parser/Http-Multipart-Data-Parser) 套件來做解析，可以輕鬆地處理掉自己寫 parser 的麻煩
 

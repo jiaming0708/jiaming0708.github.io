@@ -16,7 +16,7 @@ thumbnail:
 
 <!-- more -->
 
-## 寫法
+## Vue createApp 的三種掛載寫法
 Vue 的 CreateApp 寫法官方有提供幾種
 
 ### 使用 DOM
@@ -101,7 +101,7 @@ Vue 的 CreateApp 寫法官方有提供幾種
 
 > 參考 [官網](https://vuejs.org/guide/components/registration.html)
 
-## 寫法比較
+## 三種 createApp 寫法優缺點與適用情境比較
 
 於是我就很好奇這三種寫法有沒有比較適合的情境，畢竟我沒有寫過 Vue 所以請 ChatGPT 來協助我
 
@@ -112,7 +112,7 @@ Vue 的 CreateApp 寫法官方有提供幾種
 | **自訂 root component** | `const app = createApp({  components: { MyComponent },  setup() { ... }})`<br>`app.mount('#app')` | - 彈性高<br>- 容易擴展，適合加 router/store<br>- 結構清晰，可轉換成 `App.vue` | - 稍微多些樣板<br>- 小專案可能顯得冗餘              | 中大型專案，需集中管理      |
 
 
-## 目前公司的作法
+## 實務案例：MVC 搭配 Vue 按頁面局部掛載元件
 
 回到一開始為什麼我會對這樣的寫法充滿著不解，一開始查的時候頁面沒有打出某支 API，才發現原來是條件不滿足所以沒有 render 那個元件在 html 上而導致。
 概念大概像是這樣

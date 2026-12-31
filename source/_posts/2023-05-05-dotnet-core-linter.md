@@ -21,7 +21,7 @@ thumbnail:
 - 使用 cli 的指令 `dotnet format`，可以寫在 git hook 或是 build event 整合在一起。
 - 使用 [Roslyn Analyzers](https://github.com/dotnet/roslyn-analyzers) 在編譯的時候檢查，VS 或 Rider 都會認識並且在撰寫的階段就提示。
 
-## 使用 format
+## 使用 dotnet format 產生 .editorconfig 並格式化
 
 在 dotnet core 專案的目錄下開啟 Terminal，執行指令
 
@@ -65,7 +65,7 @@ public IEnumerable<WeatherForecast> Get()
 }
 ```
 
-## 編譯強制執行
+## 在編譯階段強制檢查（EnforceCodeStyleInBuild）
 
 前面的 format 有達到預期的一小部分，但更希望的是在 commit 或是編譯時就提醒，接下來就進一步的要求 dotnet 在編譯的時候就有錯誤失敗。
 

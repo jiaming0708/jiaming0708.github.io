@@ -17,7 +17,7 @@ thumbnail:
 
 <!-- more -->
 
-## 統一輸出格式
+## 全域設定：統一將所有 Enum 轉成字串
 
 如果想要全站的 Enum 都輸出的時候都是 string 的格式，可以在 `JsonSerializerOptions` 加上 `JsonStringEnumConverter` 設定。
 
@@ -35,7 +35,7 @@ builder.Services.Configure<JsonOptions>(options => options.SerializerOptions.Con
 
 > 這邊要注意，要根據你的寫法來使用不同的設定方法，給 minial api 的寫法沒有相容 controller 的設定。
 
-## Ignore 部分 Enum
+## 解法一：自訂 Converter 排除特定 Enum 改回數字輸出
 
 前面的做法是統一輸出格式都是 string，如果今天有一個新的 enum 並不希望被輸出成 string，那可以怎麼辦?
 
@@ -80,7 +80,7 @@ options.SerializerOptions.Converters.Add(new OptOutJsonConverterFactory(new Json
 
 > 這個做法可以優化成使用 attribute
 
-## 指定 Enum 輸出
+## 解法二：改用 JsonConverter Attribute 逐一指定 Enum 格式
 
 當 Enum 都是自己定義，那也可以換個思維，指定哪些 enum 輸出成 string，`JsonConverter` 本身可以當作一個 attribute 來使用
 有設定這些 Attribute 的在輸出時，都會根據設定來做轉換，連 service 都不用設定，更加優美

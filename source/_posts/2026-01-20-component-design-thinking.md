@@ -15,7 +15,7 @@ thumbnail: cover.jpg
 
 <!-- more -->
 
-## 原始版本
+## 原始版本：三種星星各自跑迴圈
 
 ``` typescript
 // useStartsRating.ts
@@ -62,7 +62,7 @@ export const getEmptyStarCount = (score: number): number => {
 
 > i-codicon-star-full 這幾個是 icon 元件
 
-## 第二版
+## 第二版：合併為單一迴圈計算每顆星樣式
 
 當我看到的時候，留了一句話給同事
 
@@ -119,7 +119,7 @@ export const getStarIcons = (score: number): StarIconType[] => {
   - 第一版是每個類型分開計算
   - 第二版是合在一起計算
 
-## 我的版本
+## 我的版本：拆分為單顆星與星等容器兩個元件
 
 我的設計概念是這樣，會有兩個元件
 - 一個元件是 render 單顆星，由外面決定呈現的樣式 empty/half/full

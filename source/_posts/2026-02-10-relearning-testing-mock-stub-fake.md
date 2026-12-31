@@ -21,7 +21,7 @@ thumbnail:
 
 > Dotnet 10 + xUnit + Moq
 
-## 情境一
+## 情境一：計算會員折扣（Stub / Mock / Fake 基本寫法）
 
 假設有一個服務在算訂單總價，會去查會員折扣
 
@@ -141,7 +141,7 @@ public void CalculateTotal_VipMember(string memberId, int expectedTotal)
 }
 ```
 
-## 情境二
+## 情境二：加上輸入 Trim 後，看出 Stub 與 Mock 的關鍵差異
 
 以情境一來說 stub 和 mock 的差異性沒有到很大，因此來調整一下程式，讓兩者有比較明顯的比較
 
@@ -227,7 +227,7 @@ public void Should_Call_MemberService_Once(string memberId)
 }
 ```
 
-## 總結
+## 總結：Stub、Mock、Fake 差異比較與選用原則
 
 這三種測試替身各自有適合的使用場景：
 

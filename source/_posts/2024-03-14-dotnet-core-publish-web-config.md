@@ -15,7 +15,7 @@ Dotnet Core 在發布的時候預設會輸出 web.config，發佈到 IIS 伺服�
 
 <!-- more -->
 
-## 關閉輸出
+## 避免部署覆蓋：設定 IsTransformWebConfigDisabled 關閉輸出
 
 在 server 上修改，不要讓重新佈署的時候被覆蓋，可以使用 `IsTransformWebConfigDisabled` 來關閉輸出。
 
@@ -34,7 +34,7 @@ dotnet publish -c Release -p:IsTransformWebConfigDisabled=true
   </PropertyGroup>
 ```
 
-## 建立 web.config
+## 固定自訂設定：在專案建立 web.config 讓 dotnet publish 自動合併
 
 如果是希望每個發布的 web.config 都有同樣的內容，那也可以建立 web.config 在專案中。
 標準沒有什麼設定的情況下，輸出的檔案內容如下

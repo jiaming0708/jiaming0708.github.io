@@ -17,7 +17,7 @@ thumbnail: /images/blazor.jpg
 
 > 以下版本為 Dotnet 7.0.4
 
-## Reproduce
+## 問題重現：本機正常、上線 HTTPS 後下載靜態檔卻走路由
 
 ### 專案建置
 
@@ -89,7 +89,7 @@ ngrok http 8080
 
 ![pwa-issue-reproduce](pwa-issue-reproduce.png)
 
-## Root Cause
+## 原因分析：PWA Service Worker 在 HTTPS 下攔截導覽請求
 
 使用 localhost 開啟不管是不是 PWA 網站都沒事，只要用 Domain 開啟 PWA 就會發生路由問題，這到底是為什麼？
 
@@ -461,7 +461,7 @@ self.assetsManifest = {
 };
 ```
 
-## Fix
+## 解決方式
 
 前面講了那麼多就是為了要搞懂原理，接下來就是修正問題，`service-worker-assets.js` 是編譯才產生，因此需要想辦法讓我們新增的檔案能夠被加入，在[微軟的文件](https://learn.microsoft.com/en-us/aspnet/core/blazor/progressive-web-app?view=aspnetcore-7.0&tabs=visual-studio#control-asset-caching)中其實有提到，如何增加靜態檔案的快取。
 在 `csproj` 中設定 `ServiceWorkerAssetsManifestItem` 檔案以及輸出的路徑。
@@ -498,7 +498,7 @@ self.assetsManifest = {
 
 接著使用前面架網站的方式來啟動，用瀏覽器的方式來看是否可以正常下載；可以發現還是失敗，偵錯 `onFetch` 看到 `request.mode` 是 `navigate`，因此會去走一般的請求。
 
-### 解法一
+### 解法一：在 onFetch 排除特定副檔名
 
 調整 `onFetch` 的邏輯，讓 pdf 副檔名可以走快取的邏輯。
 
@@ -520,7 +520,7 @@ async function onFetch(event) {
 
 > 如果有多個檔案的話，建議用一個資料夾會比較好控制
 
-### 解法二
+### 解法二：套用 .NET 8 作法，依 assetsManifest 判斷是否走快取
 
 前面的問題在 Dotnet 8 有被調整過，可以參考這個 [github issue](https://github.com/dotnet/aspnetcore/issues/40678)，基本上就是有在 assets 控制下的就會採用快取，底下是 Dotnet 8 部分修正的內容。
 
@@ -549,7 +549,7 @@ async function onFetch(event) {
 }
 ```
 
-### 解法三
+### 解法三：在下載連結加上 HTML download 屬性
 
 這個解法應該是最簡單的，採用標準 html 的作法，也就是加上 `download` 的屬性。
 

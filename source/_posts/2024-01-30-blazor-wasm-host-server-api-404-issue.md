@@ -16,7 +16,7 @@ thumbnail: /images/blazor.jpg
 
 <!-- more -->
 
-## 託管設定
+## 在 API Server 託管 Blazor WASM 的預設設定
 
 想要託管在 API Server，先從 nuget 安裝 `Microsoft.AspNetCore.Components.WebAssembly.Server`，並且在 `Program.cs` 加上兩行，再把前端的專案加入參考。
 
@@ -46,7 +46,7 @@ app.Run();
 
 這時候可以測試一個 GET `api/test`，正常預期是 404，但實際上是回傳 `index.html` 的內容。
 
-## 調整
+## 解法：透過 MapWhen 區分 API 與前端路由，正確回傳 404
 
 這個問題主要是因為 `MapFallbackToFile` 沒有區分前後端，因此要分開這兩個行為，可以透過 `MapWhen` 來做判斷。
 

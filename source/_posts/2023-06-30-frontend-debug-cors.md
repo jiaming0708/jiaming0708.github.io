@@ -18,7 +18,7 @@ thumbnail:
 
 <!-- more -->
 
-## 介紹
+## CORS 機制與常見後端標頭
 
 ### 什麼是CORS
 
@@ -44,7 +44,7 @@ thumbnail:
 - Access-Control-Allow-Methods，請求的來源方法，put/get/delete/patch...等等的
 - Access-Control-Allow-Headers，額外的 header 內容
 
-## 偵錯技巧
+## 前端如何定位 CORS 被擋下的原因
 
 身為前端的你，到底該如何去看是什麼鬼東西被卡住呢，根據朋友的案例，可以有兩種做法。
 
