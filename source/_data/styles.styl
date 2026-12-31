@@ -19,3 +19,70 @@
 .post-body img[width][height] {
   height: auto;
 }
+
+// WCAG AA contrast fixes (light & dark mode)
+:root {
+  --muted-text-color: #666;
+  --footer-text-color: #595959;
+  --accent-text-color: #c44108;
+  --pagination-current-bg: #555;
+  --pagination-current-color: #fff;
+}
+
+@media (prefers-color-scheme: light) {
+  .hljs-literal {
+    color: #3b702b;
+  }
+
+  .hljs-meta .hljs-string {
+    color: #1f6e8c;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --muted-text-color: #aaa;
+    --footer-text-color: #aaa;
+    --accent-text-color: #ff8a50;
+    --pagination-current-bg: #bbb;
+    --pagination-current-color: #222;
+  }
+}
+
+.posts-expand .post-meta-container,
+.post-body figure:not(.highlight) figcaption,
+.posts-collapse .post-content .collection-header small,
+.search-popup .search-icon,
+.search-popup .popup-btn-close {
+  color: var(--muted-text-color);
+}
+
+.footer {
+  color: var(--footer-text-color);
+}
+
+.pagination .page-number.current {
+  background: var(--pagination-current-bg);
+  border-color: var(--pagination-current-bg);
+  color: var(--pagination-current-color);
+}
+
+// Desktop sidebar uses --content-bg-color (#fff in light mode); mobile drawer stays dark (#222)
+@media (min-width: 992px) {
+  .site-description,
+  .site-state-item-name,
+  .popular-posts .popular-posts-item .popular-posts-time {
+    color: var(--muted-text-color);
+  }
+
+  .sidebar-nav li:hover,
+  .sidebar-toc-active .sidebar-nav-toc,
+  .sidebar-overview-active .sidebar-nav-overview,
+  .sidebar-toc-active .sidebar-nav-toc:hover,
+  .sidebar-overview-active .sidebar-nav-overview:hover,
+  .post-toc .nav .active > a,
+  .post-toc .nav .active-current > a,
+  .post-toc .nav .active-current > a:hover {
+    color: var(--accent-text-color);
+  }
+}
