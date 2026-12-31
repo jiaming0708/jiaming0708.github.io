@@ -1,6 +1,9 @@
 ---
 title: Privacy Policy
+description: Secret Note（機密檔案）的隱私權保護政策與 Cookie 使用說明。
 date: 2020-09-07 22:36:45
+sitemap: false
+noindex: true
 ---
 非常歡迎您光臨「機密檔案」（以下簡稱本網站），為了讓您能夠安心的使用本網站的各項服務與資訊，特此向您說明本網站的隱私權保護政策，以保障您的權益，請您詳閱下列內容：
 

@@ -1,4 +1,6 @@
+---
 title: 關於我
+description: 關於 Secret Note 作者 Jimmy Ho：軟體工程師的技術專長（C#、.NET Core、Angular、SQL/Oracle、Azure）與技術社群演講紀錄。
 date: 2017-02-22 12:13:58
 updated: 2018-11-28 09:22:15
 layout: page
