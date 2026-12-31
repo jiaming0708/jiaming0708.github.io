@@ -11,6 +11,7 @@ const AUTHOR_KNOWS_ABOUT = [
   '.NET Core',
   'ASP.NET',
   'Blazor',
+  'GraphQL',
   'Angular',
   'Flutter',
   'TypeScript',
