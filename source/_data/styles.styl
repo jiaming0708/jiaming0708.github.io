@@ -14,3 +14,8 @@
     margin: 0;
   }
 }
+
+// Keep aspect ratio when width/height attributes are set on post images (prevents CLS)
+.post-body img[width][height] {
+  height: auto;
+}
