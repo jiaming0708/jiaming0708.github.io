@@ -1,5 +1,6 @@
 ---
 title: Gitea 資料庫遷移
+description: 記錄將 Docker 版 Gitea 資料庫從 SQL Server 遷移至 PostgreSQL 的完整流程：以 git 帳號執行 gitea dump 指定 PostgreSQL 輸出、匯入資料並更新 app.ini 連線設定。
 date: 2023-02-20 11:06:21
 updated: 2023-02-20 11:06:21
 categories:

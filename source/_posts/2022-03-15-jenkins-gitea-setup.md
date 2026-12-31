@@ -1,5 +1,6 @@
 ---
 title: Jenkins 與 Gitea 整合
+description: 在 Windows 11 安裝 Jenkins 2.332 LTS 並整合 Gitea Plugin，涵蓋「以服務方式登入」帳號權限排除與組織專案自動掃描設定。
 series: Gitea 架設
 date: 2022-03-15 15:04:59
 updated: 2022-03-15 15:04:59

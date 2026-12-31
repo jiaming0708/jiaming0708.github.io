@@ -1,5 +1,6 @@
 ---
 title: 如何建立 Oracle database image
+description: 透過 Git sparse checkout 取得官方 oracle/docker-images 的 19c SingleInstance Dockerfile，搭配官網 dbhome 壓縮檔自建本機開發用 Oracle Docker Image 與 volume 持久化設定。
 date: 2023-01-16 10:46:13
 updated: 2023-01-16 10:46:13
 categories:

@@ -1,5 +1,6 @@
 ---
 title: '[dotnet framework] 如何使用 cli 執行測試'
+description: 整理在 CI 環境以命令列執行 .NET Framework 4.5.1 單元測試的方法，比較 MSTest.exe、VSTest.Console.exe 與 dotnet test 的使用方式與限制。
 date: 2022-10-14 14:27:37
 updated: 2022-10-14 14:27:37
 categories:

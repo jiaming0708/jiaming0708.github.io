@@ -1,5 +1,6 @@
 ---
 title: '[Blazor] 客製化元件'
+description: 整理 Blazor 自訂元件常用技巧：包含 bind 雙向綁定（Changed 事件命名規則）、多層元件雙向綁定傳遞，以及使用 RenderFragment 實作多樣板插槽。
 date: 2021-07-03 09:27:13
 updated: 2021-07-03 09:27:13
 categories:

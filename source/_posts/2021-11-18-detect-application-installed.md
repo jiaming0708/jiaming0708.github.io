@@ -1,5 +1,6 @@
 ---
 title: '在瀏覽器偵測裝置是否已經安裝應用程式'
+description: 說明在瀏覽器呼叫自訂 URL Protocol 時，透過隱藏 iframe 搭配視窗 blur 事件與 timeout 機制判斷裝置是否已安裝目標應用程式。
 date: 2021-11-18 10:10:54
 updated: 2021-11-18 10:10:54
 categories:

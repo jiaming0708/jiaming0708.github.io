@@ -1,5 +1,6 @@
 ---
 title: WCF AJAX 服務建置於 https
+description: 解決 IIS 上 AJAX-enabled WCF 服務改走 HTTPS 時回傳 404 的問題：區分 BasicHttpBinding 與 WebHttpBinding，改於 webHttpBinding 設定 Transport 安全性。
 date: 2022-03-23 14:01:46
 updated: 2022-03-23 14:01:46
 categories:

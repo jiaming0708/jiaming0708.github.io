@@ -1,5 +1,6 @@
 ---
 title: 安裝 PowerShell7 及 Window Terminal 並套用 theme 美化
+description: 在 Windows 安裝 Windows Terminal、PowerShell 7 並搭配 oh-my-posh 與 posh-git 美化終端機主題與 Git 狀態顯示的設定筆記。
 date: 2021-05-19 21:09:59
 updated: 2025-05-24 16:09:59
 categories:

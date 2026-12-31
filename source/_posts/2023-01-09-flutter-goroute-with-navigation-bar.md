@@ -1,5 +1,6 @@
 ---
 title: '[flutter] 在 GoRoute 中使用 NavigationBar'
+description: 在 Flutter 3 整合 GoRouter 6 與 BottomNavigationBar 時，改用 ShellRoute 固定底部導覽列，避免每次切換分頁整個 NavigationBar 跟著重建閃爍。
 date: 2023-01-09 10:12:05
 updated: 2023-01-09 10:12:05
 categories:

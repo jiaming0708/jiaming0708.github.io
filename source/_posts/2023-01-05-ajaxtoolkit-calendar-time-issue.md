@@ -1,5 +1,6 @@
 ---
 title: '[Debug] AjaxToolKit Calendar的時間問題'
+description: 排查 ASP.NET WebForms AjaxControlToolkit CalendarExtender 選取日期後秒數歸零（23:59:00）的套件 Bug（set_selectedDate 漏設秒數），並提供 OnClientDateSelectionChanged 前端解法。
 date: 2023-01-05 11:49:02
 updated: 2023-01-05 11:49:02
 categories:

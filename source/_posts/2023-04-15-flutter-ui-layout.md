@@ -1,5 +1,6 @@
 ---
 title: '[Flutter] 排版應用介紹'
+description: 從網頁開發者視角介紹 Flutter 常用排版元件：SizedBox、Container、Column、Row、Expanded 與 Flexible，並說明溢出錯誤（overflow）的常見雷區。
 date: 2023-04-15 23:13:05
 updated: 2023-04-15 23:13:05
 categories:

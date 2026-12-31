@@ -1,5 +1,6 @@
 ---
 title: '[Blazor] 元件測試 - 基礎篇'
+description: 在 .NET 6 Blazor WebAssembly 使用 bUnit 搭配 NUnit 建立元件測試專案，示範 Render HTML 驗證、按鈕點擊互動與元件 Parameter 傳遞測試。
 series: Blazor 元件測試
 date: 2021-12-23 22:27:50
 updated: 2021-12-23 22:27:50

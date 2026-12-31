@@ -1,5 +1,6 @@
 ---
 title: '[DotnetCore] 讀取 excel 套件整理'
+description: 實測比較 .NET Core 讀取 Excel 的四套套件（OpenXML SDK、NPOI、EPPlus、MiniExcel）的寫法差異、日期/空白列處理與商用授權注意事項。
 date: 2022-08-22 11:07:00
 updated: 2022-08-22 11:07:00
 categories:

@@ -1,5 +1,6 @@
 ---
 title: '[Blazor] 搞懂 css scope'
+description: 解析 .NET 6 Blazor CSS Isolation 的編譯屬性（b-xxxxxxxx）運作原理，以及如何透過 ::deep 選擇器讓父元件樣式套用到子元件。
 date: 2022-11-02 20:42:21
 updated: 2022-11-02 20:42:21
 categories:

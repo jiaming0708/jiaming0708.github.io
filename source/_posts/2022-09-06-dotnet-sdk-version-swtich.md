@@ -1,5 +1,6 @@
 ---
 title: '[Dotnet] 如何切換 SDK 版本'
+description: 本機安裝多版 .NET SDK（如預覽版）導致舊專案編譯失敗時，透過 dotnet --list-sdks 與 dotnet new globaljson --sdk-version 指定目錄使用的 SDK 版本。
 date: 2022-09-06 15:00:16
 updated: 2022-09-06 15:00:16
 categories:

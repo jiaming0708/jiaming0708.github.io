@@ -1,5 +1,6 @@
 ---
 title: 在本機使用Docker架Gitea和DroneCI
+description: 透過 docker-compose 在本機建置 Gitea（SQLite）與 Drone CI（含 Runner），設定 Gitea OAuth Application 並解決本機 localhost 整合問題。
 series: Gitea 架設
 date: 2021-03-22 10:04:38
 updated: 2021-03-22 10:04:38

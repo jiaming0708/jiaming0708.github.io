@@ -1,5 +1,6 @@
 ---
 title: '[Blazor] 元件測試 - mock'
+description: 在 Blazor bUnit 元件測試中使用 RichardSzalay.MockHttp 模擬 HttpClient API 回應，以及搭配 Moq 替換子元件進行隔離測試。
 series: Blazor 元件測試
 date: 2022-01-21 15:40:56
 updated: 2022-01-21 15:40:56

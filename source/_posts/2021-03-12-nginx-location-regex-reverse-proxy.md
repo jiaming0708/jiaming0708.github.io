@@ -1,5 +1,6 @@
 ---
 title: '[nginx] 設定reverse proxy當location使用regex'
+description: 解決 Nginx 在正規表達式 location 內使用 proxy_pass 帶路徑出現 cannot have URI part 錯誤：搭配 rewrite ... break 轉寫後再代理。
 date: 2021-03-13 09:03:58
 updated: 2021-03-13 09:03:58
 categories:

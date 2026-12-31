@@ -1,5 +1,6 @@
 ---
 title: '[Design Pattern] facade(外觀) 和 interpreter(直繹器) 以及 mediator(協調者)'
+description: 以 C# 範例與生活情境介紹三種設計模式：Facade（外觀封裝）、Mediator（協調者解耦）與 Interpreter（直譯器語法轉換）。
 date: 2021-08-06 10:29:54
 updated: 2021-08-06 10:29:54
 categories:

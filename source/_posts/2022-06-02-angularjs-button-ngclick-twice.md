@@ -1,5 +1,6 @@
 ---
 title: '[除蟲] AngularJS button click 執行兩次'
+description: 解決 AngularJS 在 IE 中點擊 button 導致 ng-click 觸發兩次的問題：明確加上 type="button"（避免預設 submit 行為）或使用 preventDefault 與 stopPropagation。
 date: 2022-06-02 14:39:44
 updated: 2022-06-02 14:39:44
 categories:

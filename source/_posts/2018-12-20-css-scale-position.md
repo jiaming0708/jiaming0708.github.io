@@ -1,5 +1,6 @@
 ---
 title: '[crop系列] 1 scale和position的糾葛'
+description: 解析 CSS transform scale 縮放元素時 offset 不變的特性，並提供透過 getBoundingClientRect 與偏移公式 (scale - 1) / 2 * value 計算縮放後座標的方法。
 series: crop 圖片裁切
 date: 2018-12-20 22:27:56
 updated: 2018-12-20 22:27:56

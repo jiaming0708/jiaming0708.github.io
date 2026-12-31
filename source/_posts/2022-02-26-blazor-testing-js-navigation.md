@@ -1,5 +1,6 @@
 ---
 title: '[Blazor] 元件測試 - JSRuntime、NavigationManager'
+description: 介紹在 Blazor bUnit 元件測試中模擬 IJSRuntime JavaScript 互動呼叫，以及使用內建 Fake NavigationManager 驗證頁面導轉網址的方法。
 series: Blazor 元件測試
 date: 2022-02-26 10:18:36
 updated: 2022-02-26 10:18:36

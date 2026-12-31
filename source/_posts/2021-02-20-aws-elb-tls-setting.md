@@ -1,5 +1,6 @@
 ---
 title: '[AWS] Elastic Load Balancer變更TLS的設定'
+description: 說明如何在 AWS ELB（443 Listener）調整 Security Policy（如 ELBSecurityPolicy-TLS-1-2-Ext-2018-06）關閉舊版 TLS 1.0/1.1 以符合資安檢測規範。
 date: 2021-02-20 14:33:28
 updated: 2021-02-20 14:33:28
 categories:

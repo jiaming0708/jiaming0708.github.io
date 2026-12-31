@@ -1,5 +1,6 @@
 ---
 title: '透過visual studio建立安裝檔案'
+description: 使用 Visual Studio 2019 Installer Projects（Setup Project）封裝 Windows 應用程式安裝檔，涵蓋輸出檔設定、自訂動作與執行檔數位簽章注意事項。
 date: 2021-11-06 15:37:49
 updated: 2021-11-06 15:37:49
 categories:

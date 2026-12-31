@@ -1,5 +1,6 @@
 ---
 title: '[Angular]透過輸入的方法動態載入模組'
+description: 實測在 Angular 以動態變數路徑執行 import() 載入模組失敗的原因：透過對比編譯結果說明 Webpack 靜態分析無法解析動態路徑而導致 Cannot find module。
 date: 2021-04-20 14:30:50
 updated: 2021-04-20 14:30:50
 categories:

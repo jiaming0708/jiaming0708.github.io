@@ -1,5 +1,6 @@
 ---
 title: 如何在 cli 快速操作 json 資料 - jq
+description: 介紹跨平台命令列 JSON 處理工具 jq 的安裝方式與 filter 查詢/修改語法，並以 CI/CD 動態調整 db.json 連線設定為實戰範例。
 date: 2022-06-04 21:47:46
 updated: 2022-06-04 21:47:46
 categories:

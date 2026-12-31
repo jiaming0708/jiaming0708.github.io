@@ -1,5 +1,6 @@
 ---
 title: '[crop系列] 2 canvas drawimage應用'
+description: 說明使用 HTML5 Canvas drawImage 依圖片原始解析度與縮放比例精準裁切指定區域，並將結果轉換成 Blob 上傳的作法。
 series: crop 圖片裁切
 date: 2018-12-22 10:32:17
 updated: 2018-12-22 10:32:17

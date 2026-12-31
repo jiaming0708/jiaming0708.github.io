@@ -1,5 +1,6 @@
 ---
 title: '[Blazor] 上傳檔案'
+description: 在 Blazor 使用 InputFile 搭配 MultipartFormDataContent 與 HttpClient.PostAsync 以 multipart/form-data 上傳多檔與表單欄位，並在 ASP.NET Core Controller 以 FromForm 與 IFormFile 接收。
 date: 2022-08-11 09:18:50
 updated: 2022-08-11 09:18:50
 categories:

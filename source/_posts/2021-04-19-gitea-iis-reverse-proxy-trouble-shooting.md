@@ -1,5 +1,6 @@
 ---
 title: '[IIS] Gitea 搭配 reverse proxy 的問題排解'
+description: 解決 Gitea 經由 IIS Reverse Proxy 時建立 PR 回傳 404 與 git push 回傳 401 未授權的問題，並提供完整 web.config 與伺服器變數設定。
 series: Gitea 架設
 date: 2021-04-19 21:20:54
 updated: 2021-04-19 21:20:54

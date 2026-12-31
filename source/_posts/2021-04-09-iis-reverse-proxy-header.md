@@ -1,5 +1,6 @@
 ---
 title: '[IIS] 修正 reverse proxy 的 host 問題'
+description: 解決 IIS 反向代理在跨站 OAuth 轉導時 Host 未切換導致認證失敗的問題：關閉 ARR（Application Request Routing）的 Reverse rewrite host in response headers。
 series: Gitea 架設
 date: 2021-04-09 11:36:52
 updated: 2021-04-09 11:36:52

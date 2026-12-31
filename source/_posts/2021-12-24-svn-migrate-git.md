@@ -1,5 +1,6 @@
 ---
 title: 將專案從 SVN 搬到 Git
+description: 在 Windows 10 使用 git-svn 將舊專案完整保留提交紀錄與作者對應表從 Subversion（SVN）遷移至 Git 並推送到遠端儲存庫的完整步驟。
 date: 2021-12-24 09:35:48
 updated: 2021-12-24 09:35:48
 categories:

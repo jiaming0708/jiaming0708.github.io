@@ -1,5 +1,6 @@
 ---
 title: 設定nginx的log備份機制
+description: 在 Ubuntu 升級 Nginx 1.18 後排查 log 目錄塞滿磁碟問題，說明 /etc/logrotate.d/nginx 的輪替參數設定與手動測試執行指令。
 date: 2021-01-26 10:25:27
 updated: 2025-01-22 09:14:27
 categories:

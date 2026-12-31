@@ -1,5 +1,6 @@
 ---
 title: '[nginx] reverse proxy 在 docker compose 架構下'
+description: 使用 Docker Compose 搭配 Nginx 作為反向代理，統一透過 80 port 依網域分流 Gitea 與 Drone CI 服務，並示範本機 ngrok 測試與 nginx.conf 設定。
 date: 2022-06-22 19:46:46
 updated: 2022-06-22 19:46:46
 categories:

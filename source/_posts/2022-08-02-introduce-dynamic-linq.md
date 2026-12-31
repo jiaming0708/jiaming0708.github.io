@@ -1,5 +1,6 @@
 ---
 title: '[c#] EF使用動態LINQ做查詢'
+description: 在 C# / Entity Framework 安裝 System.Linq.Dynamic.Core，透過字串表達式動態組合 LINQ Where 查詢條件，解決多欄位動態篩選限制。
 date: 2022-08-02 14:43:07
 updated: 2022-08-02 14:43:07
 categories:

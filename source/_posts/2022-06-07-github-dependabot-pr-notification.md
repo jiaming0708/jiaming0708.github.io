@@ -1,5 +1,6 @@
 ---
 title: 使用 Github Action 檢查套件更新並發送 PR
+description: 在 GitHub 啟用 Dependabot 安全性與版本更新（dependabot.yml）自動建立套件升級 PR，並透過 GitHub Actions 在 PR 建立時發送 Telegram 即時通知。
 date: 2022-06-07 20:14:13
 updated: 2022-06-07 20:14:13
 categories:

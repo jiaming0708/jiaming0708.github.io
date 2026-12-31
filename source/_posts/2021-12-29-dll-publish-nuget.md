@@ -1,5 +1,6 @@
 ---
 title: 將獨立的 dll 打包發佈到 nuget server
+description: 沒有原始碼只有獨立 DLL 時，透過 NuGet Package Explorer 編輯 metadata、指定 .NET Framework lib 版本目錄並打包發佈 nupkg 至 NuGet Server。
 date: 2021-12-29 09:02:29
 updated: 2024-08-15 09:11:00
 categories:

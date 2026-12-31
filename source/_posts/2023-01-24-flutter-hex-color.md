@@ -1,5 +1,6 @@
 ---
 title: '[flutter] 使用 16 進制定義顏色'
+description: 整理 Flutter 定義 Color 物件的常用方式（Colors、RGBO、ARGB 16 進制），並示範如何將 API 回傳的 RRGGBB 字串補上 Alpha 值轉為 Color 或擴充方法。
 date: 2023-01-24 14:16:00
 updated: 2023-01-24 14:16:00
 categories:

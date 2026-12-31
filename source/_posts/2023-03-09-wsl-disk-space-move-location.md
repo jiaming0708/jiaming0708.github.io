@@ -1,5 +1,6 @@
 ---
 title: WSL空間擴增問題排除
+description: 解決 Windows WSL 2 / Docker Desktop 的 ext4.vhdx 虛擬硬碟不斷膨脹塞滿 C 槽的問題，整理搬移虛擬硬碟至其他磁碟槽與 Podman 環境變數設定方式。
 date: 2023-03-09 20:47:23
 updated: 2023-05-11 11:31:23
 categories:

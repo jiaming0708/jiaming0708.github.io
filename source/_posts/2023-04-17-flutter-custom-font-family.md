@@ -1,5 +1,6 @@
 ---
 title: '[Flutter] 自定義字型的方法'
+description: 說明如何在 Flutter 的 pubspec.yaml 註冊自訂字型（如 Noto Sans TC）、於 MaterialApp 設定全域預設字型，以及處理巢狀 TextSpan 字型遺失問題。
 date: 2023-04-17 14:12:07
 updated: 2023-04-17 14:12:07
 categories:

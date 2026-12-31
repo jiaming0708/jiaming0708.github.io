@@ -1,5 +1,6 @@
 ---
 title: '[Jenkins] 環境建置 - 整合 Gitea 登入'
+description: 設定 Gitea OAuth2 應用程式並搭配 Jenkins 的 OpenId Connect Authentication（oic-auth）套件，實作 Jenkins 透過 Gitea 帳號單一登入認證。
 date: 2022-03-24 09:20:03
 updated: 2022-03-24 09:20:03
 categories:

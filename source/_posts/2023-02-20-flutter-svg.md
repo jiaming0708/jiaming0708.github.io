@@ -1,5 +1,6 @@
 ---
 title: '[Flutter] SVG應用'
+description: 在 Flutter 安裝 flutter_svg 套件，使用 SvgPicture.asset 與 SvgPicture.network 載入本地與網路 SVG 圖示、調整尺寸並搭配 Container 加入內縮效果。
 date: 2023-02-20 22:13:56
 updated: 2023-02-20 22:13:56
 categories:

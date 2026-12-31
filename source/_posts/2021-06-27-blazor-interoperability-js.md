@@ -1,5 +1,6 @@
 ---
 title: '[Blazor] 使用JavaScript'
+description: 整理 .NET 5 Blazor WebAssembly 透過 IJSRuntime（InvokeAsync / InvokeVoidAsync）呼叫 JavaScript 函式、傳遞參數與載入 JS 模組的實作方法。
 date: 2021-06-27 10:08:40
 updated: 2021-06-27 10:08:40
 categories:

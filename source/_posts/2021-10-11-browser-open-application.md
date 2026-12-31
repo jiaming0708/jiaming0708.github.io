@@ -1,5 +1,6 @@
 ---
 title: '如何在瀏覽器開啟應用程式'
+description: 介紹如何透過 Windows 登錄檔（HKEY_CLASSES_ROOT）註冊自訂 URL Protocol，讓網頁直接像 Zoom/Teams 一樣喚起本機桌面應用程式並傳遞參數。
 date: 2021-10-11 10:31:38
 updated: 2021-10-11 10:31:38
 categories:

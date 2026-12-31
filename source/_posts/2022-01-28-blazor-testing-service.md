@@ -1,5 +1,6 @@
 ---
 title: '[Blazor] 元件測試 - Service'
+description: 將 Blazor 元件的 API 呼叫重構為注入式 Service，並在 bUnit 中使用 Moq 模擬非同步 Service 介面、透過 AddSingleton 註冊與等待非同步狀態更新。
 series: Blazor 元件測試
 date: 2022-01-28 09:25:36
 updated: 2022-01-28 09:25:36
