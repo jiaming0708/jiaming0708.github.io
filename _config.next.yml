@@ -78,9 +78,9 @@ creative_commons:
 open_graph:
   enable: true
   options:
-    #twitter_card: <twitter:card>
-    #twitter_id: <twitter:creator>
-    #twitter_site: <twitter:site>
+    twitter_card: summary_large_image
+    twitter_id: "@Secret_GoGo"
+    twitter_site: "@Secret_GoGo"
     #twitter_image: <twitter:image>
     #google_plus: <g+:profile_link>
     #fb_admins: <fb:admin_id>
