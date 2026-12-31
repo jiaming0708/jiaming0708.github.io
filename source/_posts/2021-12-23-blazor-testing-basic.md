@@ -205,7 +205,7 @@ public void CounterShouldIncrementWhenClicked_CompareWithSnapshot()
 
 將剛剛所寫的幾個測試案例重跑過一遍，要確定這樣的修改是正確的。
 
-![image-20211223212905835](./counter-testing-after-change.png)
+![修改後重新執行 Counter 元件測試結果](./counter-testing-after-change.png)
 
 測試通過後，再來寫傳遞參數的測試案例，有兩個方法可以傳遞參數
 

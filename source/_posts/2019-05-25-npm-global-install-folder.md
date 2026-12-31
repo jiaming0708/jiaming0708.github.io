@@ -3,7 +3,11 @@ title: '[抓蟲] npm全域安裝路徑錯誤'
 date: 2019-05-25 17:20:19
 updated: 2019-05-25 17:20:19
 categories:
+- Debug
 tags:
+- Debug
+- npm
+- nvm
 ---
 
 很久沒寫angular，最近接了一個小的靜態網站，想要拿牛刀來殺雞XDDD

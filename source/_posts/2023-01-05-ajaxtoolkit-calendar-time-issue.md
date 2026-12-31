@@ -43,7 +43,7 @@ Sys.Application.add_init(function() {
 ![source-aspx-js](source-aspx-js.png)
 
 看展開後的排版，從上到下的把一段大概看一下，猜測寫入值的部分應該是在 `set_selectedDate`，從這邊下個中斷點，開始一行一行的看邏輯。
-![calendarbehavior.png](calendarbehavior.png)
+![AjaxControlToolkit CalendarBehavior set_selectedDate 中斷點偵錯](calendarbehavior.png)
 
 `d` 是選擇到的日期，`f` 是原本選擇的日期也就是帶有時分秒的，在 4734 行開始，會把 `f` 的時分秒開始寫入到 `d` 身上，問題就在這邊，有 `時Hour`、`分Minute`、`毫秒Millisecond`，但是沒看到 `秒Second`。
 嘗試把這行程式在 `監看` 執行，可以看到 `ttbEndDate` 的值就是正確的了!!
