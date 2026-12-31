@@ -1,5 +1,6 @@
 ---
 title: '[oracle] 使用者可以查詢卻無法匯出'
+description: 排查 Oracle 帳號可正常登入查詢但 Export/Import 出現 ORA-12154 錯誤的原因：密碼含有 @ 特殊字元。
 date: 2011-11-07 18:46:30
 updated: 2011-11-07 18:46:30
 categories:

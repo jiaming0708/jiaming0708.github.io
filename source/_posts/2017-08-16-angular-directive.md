@@ -1,5 +1,6 @@
 ---
 title: '[Angular] Directive介紹'
+description: 介紹 Angular Directive 的三種類型（Component、Structural、Attribute）與 @Input/@Output、@HostBinding、@HostListener 實作範例。
 date: 2017-08-16 10:32:42
 updated: 2017-08-16 10:32:42
 categories:

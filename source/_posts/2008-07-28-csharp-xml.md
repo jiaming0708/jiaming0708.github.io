@@ -1,5 +1,6 @@
 ---
 title: '[C#] 讀取xml檔'
+description: 使用 C# 的 XmlDocument 讀取 XML 檔案並解析節點內容加入 ComboBox 的範例程式。
 date: 2008-07-28 11:08:09
 updated: 2008-07-28 11:08:09
 categories:

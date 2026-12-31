@@ -1,5 +1,6 @@
 ---
 title: {{ title }}
+description:
 date: {{ date }}
 updated: {{ date }}
 categories:

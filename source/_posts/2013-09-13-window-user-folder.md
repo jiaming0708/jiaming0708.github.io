@@ -1,5 +1,6 @@
 ---
 title: '[windows] 7/8變更使用者目錄'
+description: 在安裝 Windows 7/8 時透過 robocopy 與 mklink 將 C:\Users 使用者目錄移轉至其他磁碟槽的方法。
 date: 2013-09-13 23:42:33
 updated: 2013-09-13 23:42:33
 categories:

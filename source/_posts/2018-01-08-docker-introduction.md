@@ -1,5 +1,6 @@
 ---
 title: docker初介紹
+description: Docker 入門介紹：為什麼用容器取代傳統 VM，並說明 Image、Container、Dockerfile、常用指令與 Docker Compose。
 date: 2018-01-08 20:46:53
 updated: 2018-01-08 20:46:53
 categories:

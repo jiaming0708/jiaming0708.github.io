@@ -1,5 +1,6 @@
 ---
 title: '[C#] 單一化執行'
+description: 在 C# WinForms 透過 WindowsFormsApplicationBase 實作應用程式單一實例執行，避免重複開啟視窗的作法。
 date: 2008-12-26 11:33:06
 updated: 2008-12-26 11:33:06
 categories:
