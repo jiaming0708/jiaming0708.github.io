@@ -1,14 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
-  <rect width="192" height="192" rx="28" fill="#1e1e1e"/>
-  <!-- Orange folder tab -->
-  <path d="M46 40h32c5 0 8 2 11 6l5 6h46c5 0 9 4 9 9v14H37V49c0-5 4-9 9-9z" fill="#e8943a"/>
-  <!-- Dark slate folder back -->
-  <rect x="37" y="57" width="112" height="95" rx="9" fill="#2c3849"/>
-  <!-- Off-white note sheet -->
-  <rect x="52" y="66" width="88" height="60" fill="#f5f2eb"/>
-  <!-- Teal >_ prompt -->
-  <path d="M64 78l12 11-12 11" fill="none" stroke="#3fa99c" stroke-width="6.5" stroke-linecap="square" stroke-linejoin="miter"/>
-  <rect x="81" y="96" width="17" height="5.5" fill="#3fa99c"/>
-  <!-- Front angled folder flap -->
-  <path d="M46 108h48l10-12h45c5 0 8 4 7 9l-10 40c-1 4-5 7-9 7H46c-5 0-9-4-9-9v-26c0-5 4-9 9-9z" fill="#3b4d63"/>
+  <rect x="5" y="5" width="182" height="182" rx="37" fill="#2c3b4e" stroke="#566b82" stroke-width="10"/>
+  <path d="M74 44 H126 M110 44 V114 A30 30 0 0 1 54 129" fill="none" stroke="#f59e3d" stroke-width="27" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="148" cy="134" r="13.5" fill="#47c9b6"/>
 </svg>
