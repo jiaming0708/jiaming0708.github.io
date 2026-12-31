@@ -1,13 +1,31 @@
 # robots.txt for jiaming0708.github.io
 # Compliant with RFC 9309
+# Policy: allow search engines & AI answer/citation retrieval; disallow AI model training.
 
-# Allow all crawlers by default
+# Explicitly allow AI search & citation bots
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+Allow: /
+Disallow: /search.xml
+Disallow: /_drafts/
+
+# Disallow AI model training crawlers (does not affect Google Search / AI Overviews)
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: Applebot-Extended
+Disallow: /
+
+# Allow all other crawlers by default
 User-agent: *
 # Content Signals - AI content usage preferences (https://contentsignals.org/)
 Content-Signal: ai-train=no, search=yes, ai-input=yes
 Allow: /
-
-# Disallow local search index and drafts
 Disallow: /search.xml
 Disallow: /_drafts/
 
