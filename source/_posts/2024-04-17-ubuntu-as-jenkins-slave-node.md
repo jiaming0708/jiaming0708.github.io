@@ -1,5 +1,6 @@
 ---
 title: 使用 Ubuntu 來作為 Jenkins 的 Slave Node
+description: 將 Ubuntu 22.04 設定為 Windows Jenkins Server（2.440.2）的 SSH Slave Node，涵蓋 OpenSSH 金鑰認證設定，以及 Docker socket 與 root 建置檔案權限排除。
 date: 2024-04-17 10:00:10
 updated: 2024-04-18 09:50:00
 categories:

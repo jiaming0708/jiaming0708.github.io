@@ -1,5 +1,6 @@
 ---
 title: '[DotnetCore] Options 模式的使用方法'
+description: 整理 ASP.NET Core Options 模式共用設定類別的 Named Options 寫法，以及 IOptions、IOptionsSnapshot（Scoped）與 IOptionsMonitor（Singleton）的適用差異。
 date: 2025-04-17 08:44:29
 updated: 2025-04-17 08:44:29
 categories:

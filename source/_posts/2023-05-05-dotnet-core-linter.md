@@ -1,5 +1,6 @@
 ---
 title: '[DotnetCore] 啟用 Linter 做把關'
+description: 在 .NET Core 專案導入類似 ESLint 的程式碼風格把關：結合 dotnet format、.editorconfig 規則與 csproj 的 EnforceCodeStyleInBuild 在編譯階段強制檢查。
 date: 2023-05-05 17:32:46
 updated: 2023-05-05 17:32:46
 categories:

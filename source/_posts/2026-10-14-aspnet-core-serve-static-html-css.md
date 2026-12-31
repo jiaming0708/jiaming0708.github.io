@@ -1,5 +1,6 @@
 ---
 title: '[DotnetCore] Web API 直接 serve 靜態 HTML/CSS'
+description: ASP.NET Core Web API 透過 wwwroot 搭配 UseDefaultFiles()（需在 UseStaticFiles() 之前）直接提供靜態 HTML/CSS，並整理 Linux 大小寫與 404 排查重點。
 date: 2026-10-14 20:02:59
 updated: 2026-10-14 20:02:59
 categories:

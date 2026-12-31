@@ -1,5 +1,6 @@
 ---
 title: '[Flutter] 實現帶有連結文字的 RichText'
+description: 在 Flutter 使用 Text.rich / RichText 搭配 TextSpan、TapGestureRecognizer 與 url_launcher（6.1.7），實作內嵌可點擊外部連結的條款文字。
 date: 2023-05-09 21:00:00
 updated: 2023-05-09 21:00:00
 categories:

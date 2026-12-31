@@ -1,5 +1,6 @@
 ---
 title: 前端元件設計思維探討
+description: 從星等評分（Ranking）元件的 PR Review 出發，比較多迴圈寫法、單迴圈重構、拆分子元件與效能優化等不同前端元件設計思維。
 date: 2026-01-20 13:32:20
 updated: 2026-01-20 13:32:20
 categories:

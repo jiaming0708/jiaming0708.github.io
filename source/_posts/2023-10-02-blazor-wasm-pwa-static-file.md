@@ -1,5 +1,6 @@
 ---
 title: '[Blazor] PWA 靜態檔案問題'
+description: 解析 Blazor WebAssembly PWA（.NET 7）部署至 HTTPS 網域後下載靜態 PDF/Excel 誤觸路由的原因（Service Worker 攔截 navigate），並提供調整 onFetch、套用 .NET 8 manifest 判斷與加 download 屬性三種解法。
 date: 2023-10-02 14:13:19
 updated: 2023-10-02 14:13:19
 categories:
@@ -88,7 +89,7 @@ ngrok http 8080
 
 ![pwa-issue-reproduce](pwa-issue-reproduce.png)
 
-##Root Cause
+## Root Cause
 
 使用 localhost 開啟不管是不是 PWA 網站都沒事，只要用 Domain 開啟 PWA 就會發生路由問題，這到底是為什麼？
 

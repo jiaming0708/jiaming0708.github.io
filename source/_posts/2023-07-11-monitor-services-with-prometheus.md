@@ -1,5 +1,6 @@
 ---
 title: 使用 Prometheus 來監控系統
+description: 建置 Prometheus 系統監控實戰：整合 windows_exporter、cAdvisor（Docker）與 nginx-prometheus-exporter 收集主機與服務指標並搭配 Grafana 視覺化。
 date: 2023-07-11 20:46:44
 updated: 2023-07-11 20:46:44
 categories:

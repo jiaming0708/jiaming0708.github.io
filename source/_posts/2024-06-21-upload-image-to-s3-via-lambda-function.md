@@ -1,5 +1,6 @@
 ---
 title: '[DotnetCore] Lambda Function 實作上傳圖片至 S3'
+description: 使用 C# 與 .NET Core 建立 AWS Lambda Function 上傳圖片至 S3，示範 Base64（TransferUtility）與 multipart/form-data（HttpMultipartParser）兩種請求處理作法。
 date: 2024-06-21 13:56:09
 updated: 2024-06-21 13:56:09
 categories:

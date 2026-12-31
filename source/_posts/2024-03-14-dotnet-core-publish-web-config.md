@@ -1,5 +1,6 @@
 ---
 title: '[DotnetCore] web.config 發布控制'
+description: 控制 ASP.NET Core 發布 IIS 時的 web.config 輸出：使用 IsTransformWebConfigDisabled 避免覆蓋，或在專案內建立 web.config 讓 dotnet publish 自動合併環境變數。
 date: 2024-03-14 09:10:46
 updated: 2024-03-14 09:10:46
 categories:

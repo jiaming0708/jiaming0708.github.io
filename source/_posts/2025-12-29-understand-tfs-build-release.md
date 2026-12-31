@@ -1,5 +1,6 @@
 ---
 title: 搞懂 TFS Build/Release
+description: 解析 TFS（Team Foundation Server）將 Build 與 Release 拆分並以 Artifact 串接的設計概念，並比較其與 GitHub Actions 現代 CI/CD 流程的差異。
 date: 2025-12-29 08:48:35
 updated: 2025-12-29 08:48:35
 categories:

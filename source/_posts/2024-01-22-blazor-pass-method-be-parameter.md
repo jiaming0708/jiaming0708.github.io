@@ -1,5 +1,6 @@
 ---
 title: '[Blazor] 傳遞方法為參數'
+description: 比較 Blazor 父子元件通訊使用 EventCallback 與 C# Delegate（Func）傳遞方法的差異，並提醒搭配 StateHasChanged 觸發子元件重新渲染。
 date: 2024-01-22 14:37:19
 updated: 2024-01-22 14:37:19
 categories:

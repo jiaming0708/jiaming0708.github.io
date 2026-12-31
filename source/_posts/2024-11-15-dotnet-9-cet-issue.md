@@ -1,5 +1,6 @@
 ---
 title: '[Debug]Dotnet 9 的 CET 問題'
+description: 解決升級 .NET 9 後在 Windows 10 執行 dotnet run 出現 CLR Assert failure（AreShadowStacksEnabled）錯誤：於 csproj 加入 CETCompat false 關閉預設 CET 支援。
 date: 2024-11-15 20:17:42
 updated: 2024-11-15 20:17:42
 categories:

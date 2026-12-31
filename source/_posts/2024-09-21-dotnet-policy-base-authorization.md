@@ -1,5 +1,6 @@
 ---
 title: '[DotnetCore] 實作原則型授權'
+description: 在 .NET 8 透過 AuthorizationHandler、自訂 IAuthorizationPolicyProvider 與客製 Authorize Attribute，實作結合資料庫的動態原則型授權（Policy-based Authorization）。
 date: 2024-09-21 17:19:36
 updated: 2024-09-21 17:19:36
 categories:

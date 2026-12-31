@@ -1,5 +1,6 @@
 ---
 title: Remix 佈署到 Github Pages
+description: 透過 Linux wget 鏡像下載純前端 Remix SSR 網站產出靜態檔案，並結合 GitHub Actions 自動部署到 GitHub Pages 的實作流程。
 date: 2023-08-07 20:47:36
 updated: 2023-08-07 20:47:36
 categories:

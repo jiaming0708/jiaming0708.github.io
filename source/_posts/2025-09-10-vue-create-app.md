@@ -1,5 +1,6 @@
 ---
 title: Vue 的 CreateApp 寫法和比較
+description: 比較 Vue createApp 的三種掛載方式（直接掛載 DOM、單一 RootComponent、註冊多個局部元件），並說明 MVC 搭配 Vue 依頁面按需渲染元件的實務作法。
 date: 2025-09-10 09:34:29
 updated: 2025-09-10 09:34:29
 categories:

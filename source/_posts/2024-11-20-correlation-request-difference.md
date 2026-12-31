@@ -1,5 +1,6 @@
 ---
 title: 'X-Correlation-Id 與 X-Request-Id 差異介紹'
+description: 說明分散式系統中 X-Correlation-Id（跨多服務鏈路追蹤）與 X-Request-Id（單一服務請求識別）的差異，並提供 ASP.NET Core Middleware 實作範例。
 date: 2024-11-20 21:35:54
 updated: 2024-11-20 21:35:54
 categories:

@@ -1,5 +1,6 @@
 ---
 title: 移除 Nginx/IIS 伺服器資訊
+description: 因應資安檢測移除 HTTP 回應標頭伺服器版本資訊：IIS 設定 removeServerHeader、移除 X-Powered-By 與關閉 enableVersionHeader；Nginx 設定 server_tokens off 與清除 Server 標頭。
 date: 2025-11-08 09:47:18
 updated: 2025-11-08 09:47:18
 categories:

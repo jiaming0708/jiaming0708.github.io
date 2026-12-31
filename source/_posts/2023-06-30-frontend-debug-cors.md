@@ -1,5 +1,6 @@
 ---
 title: '[Debug] 前端如何偵錯CORS'
+description: 釐清瀏覽器 CORS 與 Preflight OPTIONS 機制，並透過 DevTools Console 錯誤訊息與 Network 標頭快速定位 Access-Control-Allow-Origin/Methods/Headers 缺少的後端設定。
 date: 2023-06-30 16:21:56
 updated: 2023-06-30 16:21:56
 categories:

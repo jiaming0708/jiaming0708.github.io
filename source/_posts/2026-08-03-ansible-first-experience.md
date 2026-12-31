@@ -1,5 +1,6 @@
 ---
 title: Ansible 初體驗
+description: Ansible 自動化運維入門實戰：透過 SSH 與 YAML 管理多台主機，整理 Inventory、Playbook、Task、冪等性與 Handler 的重構練習。
 date: 2026-08-03 13:59:17
 updated: 2026-08-03 13:59:17
 categories:

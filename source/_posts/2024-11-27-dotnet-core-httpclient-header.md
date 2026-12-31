@@ -1,5 +1,6 @@
 ---
 title: '[DotnetCore] HttpClient 加上 Header 的作法'
+description: 在 .NET 9 中透過自訂 DelegatingHandler 搭配 AddHttpClient 統一為所有 HttpClient 請求加上自訂 HTTP Header，避免每次呼叫重複設定。
 date: 2024-11-27 09:12:04
 updated: 2024-11-27 09:12:04
 categories:

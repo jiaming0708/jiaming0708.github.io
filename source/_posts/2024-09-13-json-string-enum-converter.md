@@ -1,5 +1,6 @@
 ---
 title: '[DotnetCore] JsonStringEnumConverter 的應用'
+description: 在 .NET System.Text.Json 啟用全域 JsonStringEnumConverter 後，透過自訂排除式 Converter 或在個別 Enum 加上 JsonConverter Attribute 控制特定欄位維持數字輸出。
 date: 2024-09-13 19:32:22
 updated: 2024-09-13 19:32:22
 categories:

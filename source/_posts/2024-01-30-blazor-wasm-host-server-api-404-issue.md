@@ -1,5 +1,6 @@
 ---
 title: '[Blazor] 在 API 伺服器上託管 WASM 遇到的 404 問題'
+description: 解決 ASP.NET Core 託管 Blazor WebAssembly 時，呼叫不存在的 /api 路徑卻回傳 index.html 而非 404 的問題：透過 MapWhen 區分 API 與前端路由並各自註冊 UseRouting。
 date: 2024-01-30 13:24:30
 updated: 2024-01-30 13:24:30
 categories:

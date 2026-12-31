@@ -1,5 +1,6 @@
 ---
 title: 重新學習單元測試中的 Stub/Mock/Fake
+description: 以 .NET 10、xUnit 與 Moq 實例釐清單元測試中 Stub（驗證結果）、Mock（驗證互動行為）與 Fake（簡化可運作實作）的差異與選用原則。
 date: 2026-02-10 10:42:55
 updated: 2026-02-10 10:42:55
 categories:

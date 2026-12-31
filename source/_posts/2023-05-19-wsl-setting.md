@@ -1,5 +1,6 @@
 ---
 title: WSL 進階設定
+description: 透過使用者目錄下的 .wslconfig 設定檔調整 WSL 2 記憶體上限、CPU 核心數，並將 swap 檔案移至非系統槽以釋放空間。
 date: 2023-05-19 13:14:29
 updated: 2023-05-19 13:14:29
 categories:

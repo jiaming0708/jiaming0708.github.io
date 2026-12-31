@@ -1,5 +1,6 @@
 ---
 title: Supabase 初體驗
+description: Supabase（PostgreSQL BaaS）實戰筆記：涵蓋 Docker 本機開發環境建置、前端直連資料表與 RPC 查詢，以及透過 RLS（Row Level Security）控管資料權限。
 date: 2025-09-04 17:05:15
 updated: 2025-09-04 17:05:15
 categories:

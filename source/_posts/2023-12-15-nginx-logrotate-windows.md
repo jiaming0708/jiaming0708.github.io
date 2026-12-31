@@ -1,5 +1,6 @@
 ---
 title: '[nginx] 運行於 windows 底下設定 log 的備份機制'
+description: 在 Windows 環境執行 Nginx 沒有 logrotate 套件時，透過 PowerShell 腳本搭配 Windows 工作排程器（系統管理員權限）依檔案大小或換日自動輪替備份並重啟服務。
 date: 2023-12-15 15:58:03
 updated: 2023-12-15 15:58:03
 categories:

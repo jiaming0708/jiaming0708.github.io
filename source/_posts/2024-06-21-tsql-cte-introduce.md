@@ -1,5 +1,6 @@
 ---
 title: '[SQL] T-SQL 中的 CTE 介紹與應用'
+description: 介紹 SQL Server T-SQL 中 CTE（Common Table Expression）的基本語法、遞迴查詢（組織階層）範例，以及 CTE 與暫存表的效能取捨重點。
 date: 2024-06-21 09:45:22
 updated: 2024-06-21 09:45:22
 categories:
